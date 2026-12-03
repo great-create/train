@@ -20,7 +20,7 @@ void addEmployeesToFile(FILE *file, int numEmployees) {
         // 將員工資料寫入二進位檔案
         fwrite(&emp, sizeof(Employee), 1, file);
     }
-}KR$3j!bjqUqQT_m
+}
 
 void queryEmployeeSalary(FILE *file, int queryId) {
     Employee emp;
