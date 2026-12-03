@@ -21,7 +21,7 @@ void addEmployeesToFile(FILE *file, int numEmployees) {
         fwrite(&emp, sizeof(Employee), 1, file);
     }
 }
-https://docs.google.com/spreadsheets/d/1CAKo59H7oZX7NSwHGqZFBT77HvQKxfK8P4h8KZEPOwk/edit?usp=drivesdk
+
 void queryEmployeeSalary(FILE *file, int queryId) {
     Employee emp;
     fseek(file, 0, SEEK_SET);  // 從檔案開頭開始讀取
